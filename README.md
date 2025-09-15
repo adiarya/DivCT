@@ -1,12 +1,13 @@
 **Source Code for the paper**:
-[A parallel and memory efficient algorithm for constructing the contour tree](https://ieeexplore.ieee.org/document/7156387) Adity Acharya, Vijay Natarajan, IEEE PacificVis
+[A parallel and memory efficient algorithm for constructing the contour tree](https://ieeexplore.ieee.org/document/7156387)  Aditya Acharya, Vijay Natarajan, IEEE PacificVis
 
-**Requirements**:   Matlab to run subdiv.m This divides the domain into required parts, and generates the shell scripts
-                    gnu parallel to run shell scripts in parallel. `(wget -O - pi.dk/3 || curl pi.dk/3/ || fetch -o - http://pi.dk/3) | bash`
-                    gcc compiler to compile the code
-                    omp for parallelism within the code
-                    source folder contains the source code to generate and stitch the trees
-                    tmpfs of appropriate size to store intermediate files speeds up the computation
+**Requirements**:   
+1. Matlab to run subdiv.m This divides the domain into required parts, and generates the shell scripts
+2. gnu parallel to run shell scripts in parallel. `(wget -O - pi.dk/3 || curl pi.dk/3/ || fetch -o - http://pi.dk/3) | bash`
+3. gcc compiler to compile the code
+4. omp for parallelism within the code
+5. source folder contains the source code to generate and stitch the trees
+6. tmpfs of appropriate size to store intermediate files speeds up the computation
               
 Source code  for generating the trees: serialct.c, and stitching them stitch.c in source folder. Makefile is included to compile the code.
 
