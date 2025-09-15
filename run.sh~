@@ -1,0 +1,4 @@
+parallel --progress ::: "./serialct fo_1_129_129_129.raw 129 129 129 f1 1" "./serialct fo_2_129_128_129.raw 129 128 129 f2 2" "./serialct fo_3_128_129_129.raw 128 129 129 f3 3" "./serialct fo_4_128_128_129.raw 128 128 129 f4 4" "./serialct fo_5_129_129_128.raw 129 129 128 f5 5" "./serialct fo_6_129_128_128.raw 129 128 128 f6 6" "./serialct fo_7_128_129_128.raw 128 129 128 f7 7" "./serialct fo_8_128_128_128.raw 128 128 128 f8"
+parallel ::: "./stitch f1 f2 f1.1 0" "./stitch f3 f4 f3.1 0" "./stitch f5 f6 f5.1 0" "./stitch f7 f8 f7.1 0"
+parallel ::: "./stitch f1.1 f3.1 f1.2 0" "./stitch f5.1 f7.1 f5.2"
+./stitch f1.2 f5.2 f.final 1

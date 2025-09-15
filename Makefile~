@@ -1,0 +1,3 @@
+all : 
+	g++ -O3 -std=c++0x ct_serial.cpp -o serialct
+	gcc -O3 -fopenmp stitch_ba23.c -o stitch
